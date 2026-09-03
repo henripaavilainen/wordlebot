@@ -1,0 +1,10 @@
+
+Minimax, with 2.3k wordlist and AESIR as starting word:
+{1: 0, 2: 48, 3: 891, 4: 1274, 5: 118, 'X': 0}
+average score: 3.6272
+success rate: 100 %
+
+Entropy, with 2.3k wordlist and SOARE as starting word:
+{1: 0, 2: 45, 3: 1191, 4: 1027, 5: 67, 'X': 1}
+average score: 3.4775
+success rate: 99.96 %
